@@ -4,7 +4,9 @@ Personal portfolio website for Mohammed Khatiri - Computer Science Student speci
 
 ## 🌐 Live Site
 
-Visit: [https://mokhatiri.github.io](https://mokhatiri.github.io)
+Visit: [https://mohammedkhatiri.vercel.app](https://mohammedkhatiri.vercel.app)
+
+This site now forwards there.
 
 ## ✨ Features
 
